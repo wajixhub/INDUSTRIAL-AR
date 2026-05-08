@@ -1,0 +1,32 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Build output
+client/dist/
+
+# Database
+server/workguide.db
+server/workguide.db-shm
+server/workguide.db-wal
+
+# Uploads (video/foto training — troppo grandi per git)
+server/uploads/
+
+# Certificati TLS (mai in git)
+server/certs/
+
+# AI binaries ed eseguibili (troppo grandi — si scaricano a parte, vedi README)
+server/bin/
+
+# Logs
+*.log
+ollama_pull.log
+
+# Env
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#1a1a2e] text-[#f1f5f9] font-sans;
+    -webkit-font-smoothing: antialiased;
+  }
+  * { box-sizing: border-box; }
+}
+
+@layer utilities {
+  .btn-primary {
+    @apply bg-[#0066cc] hover:bg-blue-600 text-white font-bold rounded-lg transition-colors;
+  }
+  .btn-danger {
+    @apply bg-[#dc2626] hover:bg-red-700 text-white font-bold rounded-lg transition-colors;
+  }
+  .btn-success {
+    @apply bg-[#16a34a] hover:bg-green-700 text-white font-bold rounded-lg transition-colors;
+  }
+  .card {
+    @apply bg-[#16213e] border border-[#0f3460] rounded-xl;
+  }
+}
+
+/* Critical step pulsing border */
+@keyframes critical-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(220,38,38,0.7), inset 0 0 0 4px rgba(220,38,38,0.7); }
+  50%       { box-shadow: 0 0 0 12px rgba(220,38,38,0), inset 0 0 0 4px rgba(220,38,38,0.3); }
+}
+.critical-pulse {
+  animation: critical-pulse 1.5s ease-in-out infinite;
+}
+
+/* Overlay arrow animation */
+@keyframes arrow-pulse {
+  0%, 100% { opacity: 1; transform: scaleX(1); }
+  50%       { opacity: 0.6; transform: scaleX(0.92); }
+}
+.arrow-pulse { animation: arrow-pulse 1s ease-in-out infinite; }
+
+/* Box highlight blink */
+@keyframes box-blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.5; }
+}
+.box-blink { animation: box-blink 1.2s ease-in-out infinite; }
+
+/* Scrollbar */
+::-webkit-scrollbar       { width: 6px; }
+::-webkit-scrollbar-track  { background: #0f3460; }
+::-webkit-scrollbar-thumb  { background: #0066cc; border-radius: 3px; }
